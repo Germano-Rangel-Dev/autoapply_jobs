@@ -1,0 +1,5 @@
+2026-04-01 08:59:24.333501 - Erro em Desenvolvedor Ptython: Page.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("#nome")
+
+2026-04-01 08:59:24.337260 - Erro em Analista de Dados: Page.goto: Target page, context or browser has been closed

@@ -1,0 +1,1 @@
+sistema de automação com Python e Playwright capaz de aplicar automaticamente para vagas, integrando leitura de dados, interação com páginas web e registro de logs.
